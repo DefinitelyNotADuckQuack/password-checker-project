@@ -20,7 +20,7 @@ It uses a secure method that only shares the **first 5 characters** of your pass
 
 - Install dependencies with:  
 ```bash
-    pip install -r requests.txt
+    pip install -r requirements.txt
 ```
 # Usage
 
